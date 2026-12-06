@@ -1,0 +1,39 @@
+name: Update lineups
+
+on:
+  schedule:
+    - cron: "0 1 * * *"      # 每天 09:00（北京时间）
+  workflow_dispatch:          # 也可以手动点一下立即跑
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Fetch lineup codes
+        run: python scripts/fetch_sheet.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "没有变化"
+          else
+            git commit -m "chore: update lineups $(date -u +%F)"
+            git push
+          fi
