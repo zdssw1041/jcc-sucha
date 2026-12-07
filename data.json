@@ -1,253 +1,327 @@
 {
- "updated": "2026-12-06T03:00:50+08:00",
+ "updated": "2026-12-06T11:30:00+08:00",
  "source": "小鱼一图流·抢跑群表格",
  "sheet": "https://docs.qq.com/sheet/DTmVId0dNVmRVTmJC?tab=mdrc0p",
  "codes": [
   {
-   "n": "合奏十七",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAzNTgyNzU0",
-   "t": "2阶段3合奏 2~3经济",
-   "u": "https://mp.weixin.qq.com/s/agjwxE33ky88rs4g-Ys8uQ"
-  },
-  {
    "n": "5高能流行",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDMwNjYxNzYx",
-   "t": "2星炸弹",
-   "u": "https://mp.weixin.qq.com/s/5497E_-SATjrfddyPBjHVA"
+   "t": "2星炸弹；云可酷伯75血 铲可酷伯100血 比云顶强得多；用的是老数值 所以才超标",
+   "tier": "S+",
+   "u": "https://mp.weixin.qq.com/s/5497E_-SATjrfddyPBjHVA",
+   "core": ""
   },
   {
-   "n": "主宰花射VN",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTI0OTgwMjMw",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/UZtXyv4V4i3VN6gOBdt2ng"
-  },
-  {
-   "n": "爵士天使",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjkyMDQ2NzUy",
-   "t": "",
-   "u": ""
-  },
-  {
-   "n": "爵士金克丝",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1ODY2ODU0",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/CmSic_N9rFOLxd9he7aqRQ"
-  },
-  {
-   "n": "5真伤赛娜",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDgxNjE0NjQ1",
-   "t": "3真伤开局",
-   "u": "https://mp.weixin.qq.com/s/n9hFWsltc8cMJP1TQHDjEw"
-  },
-  {
-   "n": "月男璐璐",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5",
-   "t": "2星炸弹",
-   "u": "https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg"
+   "n": "合奏十七",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAzNTgyNzU0",
+   "t": "2阶段3合奏 2~3经济；琴女BUG已修 图有优化 很好理解；高难 可先熟悉编舞阿狸",
+   "tier": "S+",
+   "u": "https://mp.weixin.qq.com/s/agjwxE33ky88rs4g-Ys8uQ",
+   "core": ""
   },
   {
    "n": "4射德莱文卡莎",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzYzODM3NTc5",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/XZ-OhhkNASegaSw2VBTZEQ"
+   "t": "铲子4大触提升巨大 有转必玩",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/XZ-OhhkNASegaSw2VBTZEQ",
+   "core": ""
+  },
+  {
+   "n": "5真伤赛娜",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDgxNjE0NjQ1",
+   "t": "3真伤开局；铲真伤不计双抗真真伤 云是伪真伤",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/n9hFWsltc8cMJP1TQHDjEw",
+   "core": ""
+  },
+  {
+   "n": "主宰花射VN",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTI0OTgwMjMw",
+   "t": "铲子4大触提升巨大 有转必玩",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/UZtXyv4V4i3VN6gOBdt2ng",
+   "core": ""
   },
   {
    "n": "天才蚂蚱",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzY4NjQ1MjQ3",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/TOvESf8nqsji-ggQUeePug"
+   "t": "天才转BUG已修复，现在正常玩建议有转",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/TOvESf8nqsji-ggQUeePug",
+   "core": ""
   },
   {
-   "n": "7离子火花",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgyMjMwMTcx",
-   "t": "",
-   "u": ""
+   "n": "月男璐璐",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5",
+   "t": "2星炸弹；铲BUG月男每个飞轮都能触发璐璐；月男每个飞轮都能触发璐璐",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg",
+   "core": ""
   },
   {
-   "n": "KDA妮蔻",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU4Njc5MDcy",
-   "t": "2星妮蔻",
-   "u": "https://mp.weixin.qq.com/s/_y7QBpcxP9Y5EB8bBJq6lw"
+   "n": "爵士天使",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjkyMDQ2NzUy",
+   "t": "平滑稳定 新手推荐",
+   "tier": "S",
+   "u": "",
+   "core": ""
   },
   {
-   "n": "编舞阿狸",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MjM5MTEw",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/MPuzvp3a2VoAENa9BYT_HA"
-  },
-  {
-   "n": "凯南专属",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk4NTk4NDQ4",
-   "t": "他是电他是光",
-   "u": ""
-  },
-  {
-   "n": "6护奎桑提",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDc2MDIwNjY1",
-   "t": "拥抱 小分队 一枝独秀",
-   "u": ""
-  },
-  {
-   "n": "艾希璐璐",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mzg2MDkxOTgy",
-   "t": "2星炸弹",
-   "u": ""
-  },
-  {
-   "n": "兔兔牛牛",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwNDM0NzI2",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/YmXXjAY7rik-ALv-1VEhFg"
-  },
-  {
-   "n": "鳄鱼专属",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc3MzA4Njc5",
-   "t": "救生员值班中",
-   "u": ""
-  },
-  {
-   "n": "瑟提专属",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc3OTU4NzM4",
-   "t": "爆梗重拳",
-   "u": ""
-  },
-  {
-   "n": "7五杀-需转",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjkyNzUyNjIz",
-   "t": "",
-   "u": ""
-  },
-  {
-   "n": "4国风",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk3NTgzODY4",
-   "t": "早来1星霞",
-   "u": ""
-  },
-  {
-   "n": "KDA阿狸",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYyNjkyNDYz",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/zv4OyMihIuvtNG2Kb-VRTg"
-  },
-  {
-   "n": "4射佛耶德",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwNTc3MDcw",
-   "t": "佛耶戈开局",
-   "u": ""
+   "n": "爵士金克丝",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1ODY2ODU0",
+   "t": "平滑稳定 自动解史密奇 新手推荐",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/CmSic_N9rFOLxd9he7aqRQ",
+   "core": ""
   },
   {
    "n": "4古典烬",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU5MzA2NDkz",
-   "t": "2古典开局",
-   "u": "https://mp.weixin.qq.com/s/M3SmU3vrbUX7o6h-2tVJeg"
+   "t": "2古典开局；负面bug 比云顶差",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/M3SmU3vrbUX7o6h-2tVJeg",
+   "core": ""
   },
   {
-   "n": "爵士泽丽",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MDU4MTA4",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/QhqqRyg4mTz83_M0RlZ2yQ"
+   "n": "4国风",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk3NTgzODY4",
+   "t": "早来1星霞；天天有人问为什么 这么强 大哥人家11级",
+   "tier": "A",
+   "u": "",
+   "core": ""
   },
   {
-   "n": "爵士泽丽-带吸血鬼版",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc1NTg1MTA2",
-   "t": "",
-   "u": ""
-  },
-  {
-   "n": "7海之歌-需转",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc2MTM4NTc3",
-   "t": "",
-   "u": ""
-  },
-  {
-   "n": "主宰男枪",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwOTc4Mzk4",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/F6iX7K8qrsMzj2bZ5IvjLA"
-  },
-  {
-   "n": "爵士男枪",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAyODAxOTQ3",
-   "t": "",
-   "u": ""
-  },
-  {
-   "n": "6舞者佛耶戈",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxNDA0NjY0",
-   "t": "佛耶戈开局",
-   "u": "https://mp.weixin.qq.com/s/krV0bFXunoPtOzJPklU4ow"
-  },
-  {
-   "n": "护卫烈娜塔",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxODU5NjE3",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/YwdlULRSaqM4XJxzk_61Tw"
+   "n": "4射佛耶德",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwNTc3MDcw",
+   "t": "佛耶戈开局；铲佛耶戈 比云顶差",
+   "tier": "A",
+   "u": "",
+   "core": ""
   },
   {
    "n": "5真伤",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk5ODg2NjUw",
    "t": "3真伤开局",
-   "u": ""
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "6护奎桑提",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDc2MDIwNjY1",
+   "t": "拥抱 小分队 一枝独秀；人手2星 怎么3你别管",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "6舞者佛耶戈",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxNDA0NjY0",
+   "t": "佛耶戈开局；铲佛耶戈 比云顶差",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/krV0bFXunoPtOzJPklU4ow",
+   "core": ""
+  },
+  {
+   "n": "7五杀-需转",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjkyNzUyNjIz",
+   "t": "",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "7海之歌-需转",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc2MTM4NTc3",
+   "t": "负面bug 比云顶差",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "7离子火花",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgyMjMwMTcx",
+   "t": "唯一像人大羁绊 偷3星4费厉害 后面虚",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "KDA妮蔻",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU4Njc5MDcy",
+   "t": "2星妮蔻",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/_y7QBpcxP9Y5EB8bBJq6lw",
+   "core": ""
+  },
+  {
+   "n": "KDA阿狸",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYyNjkyNDYz",
+   "t": "",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/zv4OyMihIuvtNG2Kb-VRTg",
+   "core": ""
+  },
+  {
+   "n": "主宰男枪",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwOTc4Mzk4",
+   "t": "负面bug 比云顶差",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/F6iX7K8qrsMzj2bZ5IvjLA",
+   "core": ""
+  },
+  {
+   "n": "兔兔牛牛",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwNDM0NzI2",
+   "t": "烂局迫降优选",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/YmXXjAY7rik-ALv-1VEhFg",
+   "core": ""
+  },
+  {
+   "n": "凯南专属",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk4NTk4NDQ4",
+   "t": "他是电他是光；铲真伤不计双抗真真伤 云是伪真伤",
+   "tier": "A",
+   "u": "",
+   "core": ""
   },
   {
    "n": "巴德木木",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwMjMwNzAz",
    "t": "",
-   "u": ""
+   "tier": "A",
+   "u": "",
+   "core": ""
   },
   {
-   "n": "7摇滚-需转",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgxNzI2MzY5",
-   "t": "",
-   "u": ""
+   "n": "护卫烈娜塔",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxODU5NjE3",
+   "t": "负面bug 比云顶差",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/YwdlULRSaqM4XJxzk_61Tw",
+   "core": ""
+  },
+  {
+   "n": "爵士泽丽",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MDU4MTA4",
+   "t": "负面bug 比云顶差",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/QhqqRyg4mTz83_M0RlZ2yQ",
+   "core": ""
+  },
+  {
+   "n": "爵士泽丽-带吸血鬼版",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc1NTg1MTA2",
+   "t": "负面bug 比云顶差",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "爵士男枪",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAyODAxOTQ3",
+   "t": "负面bug 比云顶差",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "瑟提专属",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc3OTU4NzM4",
+   "t": "爆梗重拳",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "编舞阿狸",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MjM5MTEw",
+   "t": "负面bug 阿狸伤害低 比云顶差；合奏十七入门必练 多一步解史密奇 新手推荐",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/MPuzvp3a2VoAENa9BYT_HA",
+   "core": ""
+  },
+  {
+   "n": "艾希璐璐",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mzg2MDkxOTgy",
+   "t": "2星炸弹；能玩低能流行 的局不会玩他 虽然他也强",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "鳄鱼专属",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc3MzA4Njc5",
+   "t": "救生员值班中",
+   "tier": "A",
+   "u": "",
+   "core": ""
   },
   {
    "n": "4安可EZ",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYyMjA3NDky",
-   "t": "",
-   "u": "https://mp.weixin.qq.com/s/5c82ZIS7tKkhhIuAAjT-pA"
-  },
-  {
-   "n": "奥拉夫专属",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk4MTEzMzQ1",
-   "t": "狂斧渐强音",
-   "u": ""
-  },
-  {
-   "n": "卡特凯隐",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk5MDk5NjM4",
-   "t": "宝宝/不侦查",
-   "u": ""
-  },
-  {
-   "n": "伊莉丝专属",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAxNzczMTAw",
-   "t": "齿痕",
-   "u": ""
+   "t": "负面bug 比云顶差",
+   "tier": "B",
+   "u": "https://mp.weixin.qq.com/s/5c82ZIS7tKkhhIuAAjT-pA",
+   "core": ""
   },
   {
    "n": "7心之钢",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAwNjk5NjQ5",
    "t": "",
-   "u": ""
+   "tier": "B",
+   "u": "",
+   "core": ""
   },
   {
-   "n": "莉莉娅专属",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAxNDc4MDIz",
-   "t": "我又蹦又唱",
-   "u": ""
+   "n": "7摇滚-需转",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgxNzI2MzY5",
+   "t": "",
+   "tier": "B",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "伊莉丝专属",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAxNzczMTAw",
+   "t": "齿痕",
+   "tier": "B",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "卡特凯隐",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk5MDk5NjM4",
+   "t": "宝宝/不侦查",
+   "tier": "B",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "奥拉夫专属",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk4MTEzMzQ1",
+   "t": "狂斧渐强音",
+   "tier": "B",
+   "u": "",
+   "core": ""
   },
   {
    "n": "安妮专属",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAyMzU5MzA5",
    "t": "举高点提伯斯",
-   "u": ""
+   "tier": "B",
+   "u": "",
+   "core": ""
   },
   {
-   "n": "主宰花射VN",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDMzNjg0NDg3",
-   "t": "/",
-   "u": "https://mp.weixin.qq.com/s/UZtXyv4V4i3VN6gOBdt2ng"
+   "n": "莉莉娅专属",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAxNDc4MDIz",
+   "t": "我又蹦又唱",
+   "tier": "B",
+   "u": "",
+   "core": ""
   }
  ]
-}
+  }
