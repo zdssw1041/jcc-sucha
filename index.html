@@ -54,6 +54,14 @@ a{color:#8fd3ff;text-decoration:none}
 .stat div{flex:1;background:linear-gradient(180deg,#191e29,#141821);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:9px 10px;text-align:center}
 .stat b{display:block;font-size:18px;color:#ffd68a}
 .stat span{font-size:10px;color:var(--dim2)}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font-size:11.5px;padding:5px 10px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--dim);cursor:pointer;white-space:nowrap}
+.chip.on{background:linear-gradient(135deg,#ffd166,#e79f3c);color:#1b1408;border-color:transparent;font-weight:700}
+.tag{font-size:9.5px;padding:1px 6px;border-radius:5px;white-space:nowrap;border:1px solid}
+.t-bug{background:rgba(255,120,80,.14);border-color:rgba(255,120,80,.4);color:#ffb08a}
+.t-fix{background:rgba(255,255,255,.06);border-color:var(--line);color:var(--dim2)}
+.t-neg{background:rgba(255,95,109,.12);border-color:rgba(255,95,109,.35);color:#ff9aa5}
 .toast{position:fixed;left:50%;bottom:calc(86px + var(--sb));transform:translate(-50%,10px);background:rgba(28,34,48,.96);border:1px solid rgba(255,255,255,.12);color:#eef2fa;font-size:12.5px;padding:9px 15px;border-radius:12px;opacity:0;transition:.2s;pointer-events:none;z-index:50;max-width:88%;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -113,7 +121,7 @@ function pull(manual){
     return n;
   }).catch(function(e){if(manual)toast('拉取失败：'+(e.message||'网络异常'));throw e;});
 }
-var current='list',q='';
+var current='list',q='',f='all';
 function go(v){current=v;render();}
 function render(){
   var st=load();
@@ -123,19 +131,40 @@ function render(){
   var r=$('refresh');if(r)r.onclick=function(){toast('正在拉取…');pull(true);};
 }
 function renderList(){
-  $('main').innerHTML='<div class="search"><input id="q" placeholder="搜阵容名 / 简介" value="'+esc(q)+'"></div><div id="list"></div>';
+  $('main').innerHTML='<div class="search"><input id="q" placeholder="搜阵容名 / 简介" value="'+esc(q)+'"></div>'+
+    '<div class="chips">'+[['all','全部'],['hot','🔥 高热 S+/S'],['bug','⚡ 超模机制'],['neg','⚠️ 负面BUG']].map(function(x){return '<button class="chip '+(f===x[0]?'on':'')+'" data-f="'+x[0]+'">'+x[1]+'</button>';}).join('')+'</div>'+
+    '<div id="list"></div>';
   fill();
   $('q').addEventListener('input',function(){q=this.value;fill();});
 }
+function kind(c){
+  var t=c.intro||'';
+  if(/负面bug|比云顶差/.test(t)) return 'neg';
+  if(/超标|老数值|不计双抗|飞轮/.test(t)) return 'bug';
+  if(/BUG已修|BUG已修复/.test(t)) return 'fixed';
+  return '';
+}
 function fill(){
   var s=(q||'').trim().toLowerCase();
-  var list=sorted(load().codes).filter(function(c){return !s||(c.name+' '+(c.intro||'')).toLowerCase().indexOf(s)>-1;});
-  $('list').innerHTML=list.length?list.map(card).join(''):'<div class="empty">没有匹配的阵容</div>';
+  var list=sorted(load().codes).filter(function(c){
+    if(f==='hot' && !(c.tier==='S+'||c.tier==='S')) return false;
+    if(f==='bug' && kind(c)!=='bug') return false;
+    if(f==='neg' && kind(c)!=='neg') return false;
+    return !s||(c.name+' '+(c.intro||'')).toLowerCase().indexOf(s)>-1;
+  });
+  $('list').innerHTML=list.length?list.map(card).join(''):'<div class="empty">没有符合条件的阵容</div>';
 }
 function tierCls(t){return t==='S+'?'t-SP':(t==='S'?'t-S':(t==='A'?'t-A':(t==='B'?'t-B':'t-X')));}
+function tag(c){
+  var k=kind(c);
+  if(k==='bug') return '<span class="tag t-bug">超模</span>';
+  if(k==='fixed') return '<span class="tag t-fix">已修</span>';
+  if(k==='neg') return '<span class="tag t-neg">负面BUG</span>';
+  return '<span class="badge">小鱼一图流</span>';
+}
 function card(c){
   var raw='【阵容码】#'+c.name+'-小鱼一图流#'+c.code;
-  return '<div class="card"><div class="top"><span class="tier '+tierCls(c.tier)+'">'+esc(c.tier||'?')+'</span><h3>'+esc(c.name)+'</h3><span class="badge">小鱼一图流</span></div>'+
+  return '<div class="card"><div class="top"><span class="tier '+tierCls(c.tier)+'">'+esc(c.tier||'?')+'</span><h3>'+esc(c.name)+'</h3>'+tag(c)+'</div>'+
     (c.intro?'<p class="note">'+esc(c.intro)+'</p>':'')+
     '<div class="code">'+esc(c.code)+'</div>'+
     '<div class="foot"><span>'+esc(c.date||'已收录')+'</span><span class="r">'+(c.url?'<a href="'+esc(c.url)+'" target="_blank">原文</a>':'')+'<button class="btn" data-copy="'+esc(raw)+'">复制阵容码</button></span></div></div>';
@@ -160,6 +189,7 @@ function renderMe(){
   $('reset').onclick=function(){localStorage.removeItem(KEY);q='';go('list');toast('已清空');};
 }
 document.addEventListener('click',function(e){
+  var fb=e.target.closest('[data-f]');if(fb){f=fb.getAttribute('data-f');renderList();return;}
   var g=e.target.closest('[data-go]');if(g){go(g.getAttribute('data-go'));return;}
   var c=e.target.closest('[data-copy]');if(c){copyText(c.getAttribute('data-copy'));return;}
 });
