@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0d13">
+<title>阵容码 · 小鱼一图流</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#0b0d13;--line:#262c3b;--txt:#e9edf6;--dim:#98a2b6;--dim2:#6a7387;--gold:#ffc857;--sb:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0}
+body{background:#05060a;color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif;font-size:14px}
+#app{max-width:480px;margin:0 auto;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;position:relative;
+  background:radial-gradient(120% 60% at 50% -10%,rgba(255,200,87,.10),transparent 60%),var(--bg)}
+header{padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 8px;display:flex;align-items:center;gap:10px}
+header h1{margin:0;font-size:19px;font-weight:700}
+header p{margin:2px 0 0;font-size:11px;color:var(--dim2)}
+header .ht{flex:1;min-width:0}
+.iconbtn{width:36px;height:36px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--txt);font-size:16px;display:grid;place-items:center}
+main{flex:1;overflow-y:auto;padding:6px 14px calc(84px + var(--sb))}
+nav{position:absolute;left:0;right:0;bottom:0;display:flex;background:rgba(11,13,19,.96);border-top:1px solid rgba(255,255,255,.07);padding-bottom:var(--sb)}
+nav .tab{flex:1;padding:10px 0;text-align:center;font-size:11px;color:var(--dim2)}
+nav .tab.on{color:var(--gold)}
+nav .tab b{display:block;font-size:15px;font-weight:400;margin-bottom:2px}
+.search{display:flex;align-items:center;gap:8px;background:#1d2230;border:1px solid var(--line);border-radius:12px;padding:8px 11px;margin:6px 0 10px}
+.search input{flex:1;border:0;background:transparent;color:var(--txt);font-size:13.5px;outline:none;min-width:0}
+.search input::placeholder{color:var(--dim2)}
+.tier{flex:0 0 auto;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:6px;letter-spacing:.5px;min-width:26px;text-align:center}
+.t-SP{background:linear-gradient(135deg,#ffd166,#ff7b54);color:#20160a}
+.t-S{background:linear-gradient(135deg,#b59cff,#7c5cff);color:#120b26}
+.t-A{background:linear-gradient(135deg,#8fd3ff,#4b8dff);color:#08162b}
+.t-B{background:linear-gradient(135deg,#8ff0c4,#35c07a);color:#062015}
+.t-X{background:#2b3242;color:#98a2b6}
+.card{background:linear-gradient(180deg,#191e29,#141821);border:1px solid rgba(255,255,255,.065);border-radius:16px;padding:12px 13px;margin-bottom:10px}
+.card .top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.card h3{margin:0;font-size:15px;font-weight:700;flex:1;min-width:0}
+.badge{font-size:10px;padding:1px 6px;border-radius:5px;background:rgba(56,214,196,.12);border:1px solid rgba(56,214,196,.28);color:#7fe8d8;white-space:nowrap}
+.note{font-size:11.5px;color:#b9c2d3;margin:0 0 8px;line-height:1.55}
+.code{font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8fe8d4;background:rgba(0,0,0,.32);border:1px solid rgba(56,214,196,.15);border-radius:9px;padding:7px 9px;word-break:break-all;line-height:1.5}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px;font-size:10.5px;color:var(--dim2);gap:8px}
+.foot .r{display:flex;gap:8px;align-items:center}
+.btn{font-size:12px;padding:6px 11px;border-radius:9px;border:1px solid rgba(255,200,87,.38);background:rgba(255,200,87,.12);color:#ffd98d;font-weight:600}
+.btn.ghost{border-color:var(--line);background:transparent;color:var(--txt);font-weight:500}
+a{color:#8fd3ff;text-decoration:none}
+.empty{text-align:center;color:var(--dim2);font-size:12.5px;padding:40px 0}
+.blk{background:linear-gradient(180deg,#191e29,#141821);border:1px solid rgba(255,255,255,.065);border-radius:16px;padding:12px 13px;margin-bottom:10px}
+.blk h4{margin:0 0 8px;font-size:12px;color:var(--dim);font-weight:500}
+.row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);font-size:13px}
+.row:last-child{border-bottom:0}
+.row .g{flex:1;min-width:0}
+.row small{display:block;font-size:10.5px;color:var(--dim2);margin-top:2px}
+.tiny{font-size:11px;color:var(--dim2);line-height:1.6}
+.stat{display:flex;gap:8px;margin:2px 0 12px}
+.stat div{flex:1;background:linear-gradient(180deg,#191e29,#141821);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:9px 10px;text-align:center}
+.stat b{display:block;font-size:18px;color:#ffd68a}
+.stat span{font-size:10px;color:var(--dim2)}
+.toast{position:fixed;left:50%;bottom:calc(86px + var(--sb));transform:translate(-50%,10px);background:rgba(28,34,48,.96);border:1px solid rgba(255,255,255,.12);color:#eef2fa;font-size:12.5px;padding:9px 15px;border-radius:12px;opacity:0;transition:.2s;pointer-events:none;z-index:50;max-width:88%;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div id="app"><header id="hdr"></header><main id="main"></main><nav id="nav"></nav></div>
+<div class="toast" id="toast"></div>
+<script>
+var SEED = [{"n":"5高能流行","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2NDMwNjYxNzYx","t":"2星炸弹；云可酷伯75血 铲可酷伯100血 比云顶强得多；用的是老数值 所以才超标","tier":"S+","u":"https://mp.weixin.qq.com/s/5497E_-SATjrfddyPBjHVA"},{"n":"合奏十七","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAzNTgyNzU0","t":"2阶段3合奏 2~3经济；琴女BUG已修 图有优化 很好理解；高难 可先熟悉编舞阿狸","tier":"S+","u":"https://mp.weixin.qq.com/s/agjwxE33ky88rs4g-Ys8uQ"},{"n":"4射德莱文卡莎","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzYzODM3NTc5","t":"铲子4大触提升巨大 有转必玩","tier":"S","u":"https://mp.weixin.qq.com/s/XZ-OhhkNASegaSw2VBTZEQ"},{"n":"5真伤赛娜","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2NDgxNjE0NjQ1","t":"3真伤开局；铲真伤不计双抗真真伤 云是伪真伤","tier":"S","u":"https://mp.weixin.qq.com/s/n9hFWsltc8cMJP1TQHDjEw"},{"n":"主宰花射VN","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2NTI0OTgwMjMw","t":"铲子4大触提升巨大 有转必玩","tier":"S","u":"https://mp.weixin.qq.com/s/UZtXyv4V4i3VN6gOBdt2ng"},{"n":"天才蚂蚱","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzY4NjQ1MjQ3","t":"天才转BUG已修复，现在正常玩建议有转","tier":"S","u":"https://mp.weixin.qq.com/s/TOvESf8nqsji-ggQUeePug"},{"n":"月男璐璐","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5","t":"2星炸弹；铲BUG月男每个飞轮都能触发璐璐；月男每个飞轮都能触发璐璐","tier":"S","u":"https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg"},{"n":"爵士天使","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjkyMDQ2NzUy","t":"平滑稳定 新手推荐","tier":"S","u":""},{"n":"爵士金克丝","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1ODY2ODU0","t":"平滑稳定 自动解史密奇 新手推荐","tier":"S","u":"https://mp.weixin.qq.com/s/CmSic_N9rFOLxd9he7aqRQ"},{"n":"4古典烬","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU5MzA2NDkz","t":"2古典开局；负面bug 比云顶差","tier":"A","u":"https://mp.weixin.qq.com/s/M3SmU3vrbUX7o6h-2tVJeg"},{"n":"4国风","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk3NTgzODY4","t":"早来1星霞；天天有人问为什么 这么强 大哥人家11级","tier":"A","u":""},{"n":"4射佛耶德","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwNTc3MDcw","t":"佛耶戈开局；铲佛耶戈 比云顶差","tier":"A","u":""},{"n":"5真伤","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk5ODg2NjUw","t":"3真伤开局","tier":"A","u":""},{"n":"6护奎桑提","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2NDc2MDIwNjY1","t":"拥抱 小分队 一枝独秀；人手2星 怎么3你别管","tier":"A","u":""},{"n":"6舞者佛耶戈","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxNDA0NjY0","t":"佛耶戈开局；铲佛耶戈 比云顶差","tier":"A","u":"https://mp.weixin.qq.com/s/krV0bFXunoPtOzJPklU4ow"},{"n":"7五杀-需转","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjkyNzUyNjIz","t":"","tier":"A","u":""},{"n":"7海之歌-需转","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc2MTM4NTc3","t":"负面bug 比云顶差","tier":"A","u":""},{"n":"7离子火花","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgyMjMwMTcx","t":"唯一像人大羁绊 偷3星4费厉害 后面虚","tier":"A","u":""},{"n":"KDA妮蔻","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU4Njc5MDcy","t":"2星妮蔻","tier":"A","u":"https://mp.weixin.qq.com/s/_y7QBpcxP9Y5EB8bBJq6lw"},{"n":"KDA阿狸","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYyNjkyNDYz","t":"","tier":"A","u":"https://mp.weixin.qq.com/s/zv4OyMihIuvtNG2Kb-VRTg"},{"n":"主宰男枪","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwOTc4Mzk4","t":"负面bug 比云顶差","tier":"A","u":"https://mp.weixin.qq.com/s/F6iX7K8qrsMzj2bZ5IvjLA"},{"n":"兔兔牛牛","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwNDM0NzI2","t":"烂局迫降优选","tier":"A","u":"https://mp.weixin.qq.com/s/YmXXjAY7rik-ALv-1VEhFg"},{"n":"凯南专属","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk4NTk4NDQ4","t":"他是电他是光；铲真伤不计双抗真真伤 云是伪真伤","tier":"A","u":""},{"n":"巴德木木","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwMjMwNzAz","t":"","tier":"A","u":""},{"n":"护卫烈娜塔","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxODU5NjE3","t":"负面bug 比云顶差","tier":"A","u":"https://mp.weixin.qq.com/s/YwdlULRSaqM4XJxzk_61Tw"},{"n":"爵士泽丽","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MDU4MTA4","t":"负面bug 比云顶差","tier":"A","u":"https://mp.weixin.qq.com/s/QhqqRyg4mTz83_M0RlZ2yQ"},{"n":"爵士泽丽-带吸血鬼版","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc1NTg1MTA2","t":"负面bug 比云顶差","tier":"A","u":""},{"n":"爵士男枪","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAyODAxOTQ3","t":"负面bug 比云顶差","tier":"A","u":""},{"n":"瑟提专属","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc3OTU4NzM4","t":"爆梗重拳","tier":"A","u":""},{"n":"编舞阿狸","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MjM5MTEw","t":"负面bug 阿狸伤害低 比云顶差；合奏十七入门必练 多一步解史密奇 新手推荐","tier":"A","u":"https://mp.weixin.qq.com/s/MPuzvp3a2VoAENa9BYT_HA"},{"n":"艾希璐璐","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mzg2MDkxOTgy","t":"2星炸弹；能玩低能流行 的局不会玩他 虽然他也强","tier":"A","u":""},{"n":"鳄鱼专属","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc3MzA4Njc5","t":"救生员值班中","tier":"A","u":""},{"n":"4安可EZ","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYyMjA3NDky","t":"负面bug 比云顶差","tier":"B","u":"https://mp.weixin.qq.com/s/5c82ZIS7tKkhhIuAAjT-pA"},{"n":"7心之钢","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAwNjk5NjQ5","t":"","tier":"B","u":""},{"n":"7摇滚-需转","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgxNzI2MzY5","t":"","tier":"B","u":""},{"n":"伊莉丝专属","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAxNzczMTAw","t":"齿痕","tier":"B","u":""},{"n":"卡特凯隐","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk5MDk5NjM4","t":"宝宝/不侦查","tier":"B","u":""},{"n":"奥拉夫专属","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjk4MTEzMzQ1","t":"狂斧渐强音","tier":"B","u":""},{"n":"安妮专属","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAyMzU5MzA5","t":"举高点提伯斯","tier":"B","u":""},{"n":"莉莉娅专属","c":"MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAxNDc4MDIz","t":"我又蹦又唱","tier":"B","u":""}];
+var META = {"updated":"2026-12-06T11:30:00+08:00","source":"小鱼一图流·抢跑群表格","sheet":"https://docs.qq.com/sheet/DTmVId0dNVmRVTmJC?tab=mdrc0p"};
+var KEY='jcc_sheet_v2';
+var CLOUD=['https://raw.githubusercontent.com/zdssw1041/jcc-sucha/main/data.json','https://cdn.jsdelivr.net/gh/zdssw1041/jcc-sucha@main/data.json'];
+var ORDER={'S+':0,'S':1,'A':2,'B':3,'C':4,'D':5};
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m];});}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('on');},1900);}
+function copyText(txt){
+  function fb(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}ta.remove();toast(ok?'已复制':'复制失败，请长按代码');}
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function(){toast('已复制，去游戏导入');},fb); else fb();
+}
+function load(){
+  var s=null;try{s=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
+  if(!s||!Array.isArray(s.codes)) s={codes:[],lastCloud:0,updated:'',auto:true};
+  if(!s.codes.length){
+    s.codes=SEED.map(function(x,i){return {id:'s'+i,name:x.n,code:x.c,intro:x.t||'',tier:x.tier||'?',source:'小鱼一图流',url:x.u||'',date:(META.updated||'').slice(0,10)};});
+    s.updated=META.updated||'';save(s);
+  }
+  if(typeof s.auto!=='boolean') s.auto=true;
+  return s;
+}
+function save(s){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
+function fmt(ts){if(!ts)return '从未';var d=(Date.now()-ts)/1000;if(d<90)return '刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';if(d<86400)return Math.floor(d/3600)+' 小时前';var t=new Date(ts);return (t.getMonth()+1)+'/'+t.getDate()+' '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2);}
+function sorted(list){return list.slice().sort(function(a,b){var x=ORDER[a.tier]==null?9:ORDER[a.tier],y=ORDER[b.tier]==null?9:ORDER[b.tier];return x-y||String(a.name).localeCompare(String(b.name),'zh');});}
+function pull(manual){
+  function tryAt(i){
+    if(i>=CLOUD.length)return Promise.reject(new Error('云端不可达'));
+    var req=fetch(CLOUD[i]+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();});
+    var guard=new Promise(function(_,rej){setTimeout(function(){rej(new Error('超时'));},7000);});
+    return Promise.race([req,guard]).catch(function(){return tryAt(i+1);});
+  }
+  return tryAt(0).then(function(j){
+    var s=load(),n=0;
+    (j.codes||[]).forEach(function(x){
+      if(s.codes.some(function(c){return c.code===x.c;}))return;
+      s.codes.push({id:'c'+Date.now()+n,name:x.n,code:x.c,intro:x.t||'',tier:x.tier||'?',source:'小鱼一图流',url:x.u||'',date:(j.updated||'').slice(0,10)});n++;
+    });
+    // 同步已有条目的强度/简介（表格可能会改）
+    (j.codes||[]).forEach(function(x){
+      var e=s.codes.filter(function(c){return c.code===x.c;})[0];
+      if(e){ if(x.tier) e.tier=x.tier; if(x.t) e.intro=x.t; if(x.n) e.name=x.n; if(x.u) e.url=x.u; }
+    });
+    s.lastCloud=Date.now();s.updated=j.updated||s.updated;save(s);
+    if(current==='list')renderList();
+    if(current==='update')renderUpdate();
+    if(manual)toast(n?('新增 '+n+' 条阵容码'):'已是最新');
+    else if(n)toast('云端新增 '+n+' 条');
+    return n;
+  }).catch(function(e){if(manual)toast('拉取失败：'+(e.message||'网络异常'));throw e;});
+}
+var current='list',q='';
+function go(v){current=v;render();}
+function render(){
+  var st=load();
+  $('hdr').innerHTML='<div class="ht"><h1>'+(current==='list'?'阵容码':(current==='update'?'更新':'我的'))+'</h1><p>小鱼一图流 · 抢跑群表格'+(current==='list'?' · '+st.codes.length+' 套':'')+'</p></div>'+(current==='list'?'<button class="iconbtn" id="refresh">⟳</button>':'');
+  $('nav').innerHTML=[['list','阵容','☰'],['update','更新','⟳'],['me','我的','☺']].map(function(t){return '<div class="tab '+(current===t[0]?'on':'')+'" data-go="'+t[0]+'"><b>'+t[2]+'</b>'+t[1]+'</div>';}).join('');
+  if(current==='list')renderList();else if(current==='update')renderUpdate();else renderMe();
+  var r=$('refresh');if(r)r.onclick=function(){toast('正在拉取…');pull(true);};
+}
+function renderList(){
+  $('main').innerHTML='<div class="search"><input id="q" placeholder="搜阵容名 / 简介" value="'+esc(q)+'"></div><div id="list"></div>';
+  fill();
+  $('q').addEventListener('input',function(){q=this.value;fill();});
+}
+function fill(){
+  var s=(q||'').trim().toLowerCase();
+  var list=sorted(load().codes).filter(function(c){return !s||(c.name+' '+(c.intro||'')).toLowerCase().indexOf(s)>-1;});
+  $('list').innerHTML=list.length?list.map(card).join(''):'<div class="empty">没有匹配的阵容</div>';
+}
+function tierCls(t){return t==='S+'?'t-SP':(t==='S'?'t-S':(t==='A'?'t-A':(t==='B'?'t-B':'t-X')));}
+function card(c){
+  var raw='【阵容码】#'+c.name+'-小鱼一图流#'+c.code;
+  return '<div class="card"><div class="top"><span class="tier '+tierCls(c.tier)+'">'+esc(c.tier||'?')+'</span><h3>'+esc(c.name)+'</h3><span class="badge">小鱼一图流</span></div>'+
+    (c.intro?'<p class="note">'+esc(c.intro)+'</p>':'')+
+    '<div class="code">'+esc(c.code)+'</div>'+
+    '<div class="foot"><span>'+esc(c.date||'已收录')+'</span><span class="r">'+(c.url?'<a href="'+esc(c.url)+'" target="_blank">原文</a>':'')+'<button class="btn" data-copy="'+esc(raw)+'">复制阵容码</button></span></div></div>';
+}
+function renderUpdate(){
+  var st=load(), cnt={};st.codes.forEach(function(c){cnt[c.tier||'?']=(cnt[c.tier||'?']||0)+1;});
+  $('main').innerHTML='<div class="stat">'+['S+','S','A','B'].map(function(t){return '<div><b>'+(cnt[t]||0)+'</b><span>'+t+' 强度</span></div>';}).join('')+'</div>'+
+    '<div class="blk"><h4>云端数据</h4>'+
+      '<div class="row"><div class="g">GitHub 每日更新<small>每天 09:00 抓表格；上次 '+fmt(st.lastCloud)+'</small></div><button class="btn" id="pull">立即拉取</button></div>'+
+      '<div class="row"><div class="g">自动更新<small>打开时距上次超过 12 小时自动拉</small></div><button class="btn '+(st.auto?'':'ghost')+'" id="auto">'+(st.auto?'已开启':'已关闭')+'</button></div>'+
+      '<div class="row"><div class="g">数据日期<small>'+esc((st.updated||'').slice(0,16).replace('T',' '))+'</small></div></div>'+
+    '</div>'+
+    '<div class="blk"><h4>数据来源</h4><div class="tiny">只使用这一份表格：<br><a href="'+esc(META.sheet)+'" target="_blank">小鱼一图流 · S19 抢跑群</a><br><br>机器人：<a href="https://github.com/zdssw1041/jcc-sucha" target="_blank">github.com/zdssw1041/jcc-sucha</a></div></div>'+
+    '<div class="blk"><h4>导入方式</h4><div class="tiny">游戏 → 阵容 → 新建阵容 → 导入代码，粘贴整段。<br>手机失败时先粘到微信聊天框，再从聊天框复制。</div></div>';
+  $('pull').onclick=function(){toast('正在拉取…');pull(true);};
+  $('auto').onclick=function(){var s=load();s.auto=!s.auto;save(s);renderUpdate();};
+}
+function renderMe(){
+  $('main').innerHTML='<div class="blk"><h4>说明</h4><div class="tiny">只收录「小鱼一图流」抢跑群表格里的阵容与阵容码，按表格的强度（S+ / S / A / B）排序，简介取自表格的「刚需前置 / 提上限 / 版本改动」。<br>数据非官方，以游戏内为准。</div></div>'+
+    '<div class="blk"><h4>操作</h4><div class="row"><div class="g">清空本地缓存<small>恢复内置的 '+SEED.length+' 套</small></div><button class="btn ghost" id="reset">清空</button></div>'+
+    '<div class="row"><div class="g">版本<small>'+esc(META.updated||'')+' · 单文件离线版</small></div></div></div>';
+  $('reset').onclick=function(){localStorage.removeItem(KEY);q='';go('list');toast('已清空');};
+}
+document.addEventListener('click',function(e){
+  var g=e.target.closest('[data-go]');if(g){go(g.getAttribute('data-go'));return;}
+  var c=e.target.closest('[data-copy]');if(c){copyText(c.getAttribute('data-copy'));return;}
+});
+(function init(){render();var st=load();if(st.auto&&Date.now()-(st.lastCloud||0)>12*3600*1000){setTimeout(function(){pull(false).catch(function(){});},1200);}})();
+</script>
+</body>
+</html>
