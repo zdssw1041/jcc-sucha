@@ -1,44 +1,28 @@
 {
- "updated": "2026-12-07T09:40:37+08:00",
+ "updated": "2026-12-08T11:46:47+08:00",
  "source": "小鱼一图流·抢跑群表格",
  "sheet": "https://docs.qq.com/sheet/DTmVId0dNVmRVTmJC?tab=mdrc0p",
  "codes": [
   {
-   "n": "5真伤亚索",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTUxNjQ0NjIx",
-   "t": "3真伤开局 不强求；上限比赛娜低，毕竟3星3费＞2星4费；傻子阵容",
-   "tier": "S+",
-   "u": "https://mp.weixin.qq.com/s/84su3sKZCdvZfIBENW1q7Q",
-   "core": ""
-  },
-  {
-   "n": "5真伤赛娜",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDgxNjE0NjQ1",
-   "t": "3真伤开局 不强求；铲真伤不计双抗真真伤 云是伪真伤；傻子阵容",
-   "tier": "S+",
-   "u": "https://mp.weixin.qq.com/s/n9hFWsltc8cMJP1TQHDjEw",
-   "core": ""
-  },
-  {
-   "n": "5高能流行",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDMwNjYxNzYx",
-   "t": "2星炸弹；云可酷伯75血 铲可酷伯100血 比云顶强得多；傻子阵容",
-   "tier": "S+",
-   "u": "https://mp.weixin.qq.com/s/5497E_-SATjrfddyPBjHVA",
-   "core": ""
-  },
-  {
    "n": "4射德莱文卡莎",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzYzODM3NTc5",
-   "t": "有转才能跟上面的同桌",
+   "t": "",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/XZ-OhhkNASegaSw2VBTZEQ",
    "core": ""
   },
   {
+   "n": "5高能流行",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDMwNjYxNzYx",
+   "t": "2星炸弹；已修复",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/5497E_-SATjrfddyPBjHVA",
+   "core": ""
+  },
+  {
    "n": "主宰花射VN",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTI0OTgwMjMw",
-   "t": "有人玩不到炸弹/真伤",
+   "t": "",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/UZtXyv4V4i3VN6gOBdt2ng",
    "core": ""
@@ -46,7 +30,7 @@
   {
    "n": "凯南专属",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTcxNTg4MjAz",
-   "t": "他是电他是光；铲真伤不计双抗真真伤 云是伪真伤；真伤王朝 耗子喝汤",
+   "t": "他是电他是光；已修复",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/-ZmS5PwKkFgUWwUCTK8-Cg",
    "core": ""
@@ -54,7 +38,7 @@
   {
    "n": "合奏十七",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAzNTgyNzU0",
-   "t": "2阶段3合奏 2~3经济；琴女BUG已修 图有优化 很好理解；不会就先去练编舞阿狸",
+   "t": "2阶段3合奏 2~3经济；可以先练 编舞阿狸",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/agjwxE33ky88rs4g-Ys8uQ",
    "core": ""
@@ -62,23 +46,31 @@
   {
    "n": "天才蚂蚱",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzY4NjQ1MjQ3",
-   "t": "有转才能跟上面的同桌",
+   "t": "",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/TOvESf8nqsji-ggQUeePug",
    "core": ""
   },
   {
-   "n": "月男璐璐",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5",
-   "t": "2星炸弹；铲BUG月男每个飞轮都能触发璐璐；玩炸弹的人太多了",
+   "n": "护卫狗头",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NzE2NzQ2MjIx",
+   "t": "也叫护卫芬妮 或护卫烈娜塔；先做后排+狗头，贾慢捡",
    "tier": "S",
-   "u": "https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg",
+   "u": "https://mp.weixin.qq.com/s/ucSSL7U-Gpb0x-WqPDbLqw",
+   "core": ""
+  },
+  {
+   "n": "永恩阿狸",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NzE5NDU0MDU0",
+   "t": "阿狸伤害低盖伦冕卫强",
+   "tier": "S",
+   "u": "",
    "core": ""
   },
   {
    "n": "爵士天使",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NjEyNTcxMjc4",
-   "t": "有人玩不到炸弹/真伤",
+   "t": "",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/wGWFys4htFnHHF3lZtenyg",
    "core": ""
@@ -94,9 +86,17 @@
   {
    "n": "爵士金克丝",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1ODY2ODU0",
-   "t": "有人玩不到炸弹/真伤",
+   "t": "",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/CmSic_N9rFOLxd9he7aqRQ",
+   "core": ""
+  },
+  {
+   "n": "编舞铁男",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NjIwNTc2MTQ5",
+   "t": "",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/luQDMv44vhA65bRXzz7LkA",
    "core": ""
   },
   {
@@ -129,6 +129,22 @@
    "t": "3真伤开局",
    "tier": "A",
    "u": "",
+   "core": ""
+  },
+  {
+   "n": "5真伤亚索",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTUxNjQ0NjIx",
+   "t": "3真伤开局 不强求；已修复",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/84su3sKZCdvZfIBENW1q7Q",
+   "core": ""
+  },
+  {
+   "n": "5真伤赛娜",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDgxNjE0NjQ1",
+   "t": "3真伤开局 不强求；已修复",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/n9hFWsltc8cMJP1TQHDjEw",
    "core": ""
   },
   {
@@ -166,7 +182,7 @@
   {
    "n": "7离子火花",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgyMjMwMTcx",
-   "t": "唯一是人的大羁绊",
+   "t": "",
    "tier": "A",
    "u": "",
    "core": ""
@@ -174,7 +190,7 @@
   {
    "n": "KDA妮蔻",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU4Njc5MDcy",
-   "t": "2星妮蔻；COS低能流行",
+   "t": "2星妮蔻",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/_y7QBpcxP9Y5EB8bBJq6lw",
    "core": ""
@@ -236,6 +252,14 @@
    "core": ""
   },
   {
+   "n": "月男璐璐",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5",
+   "t": "2星炸弹；已修复 可能再降",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg",
+   "core": ""
+  },
+  {
    "n": "爵士VN95",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTQyODUzNDE1",
    "t": "",
@@ -276,17 +300,9 @@
    "core": ""
   },
   {
-   "n": "编舞铁男",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NjIwNTc2MTQ5",
-   "t": "1星怕真伤 很容易死",
-   "tier": "A",
-   "u": "",
-   "core": ""
-  },
-  {
    "n": "编舞阿狸",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MjM5MTEw",
-   "t": "负面bug 阿狸伤害低 比云顶差；阿狸伤害低于预期big",
+   "t": "阿狸伤害低于预期big",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/MPuzvp3a2VoAENa9BYT_HA",
    "core": ""
@@ -294,7 +310,7 @@
   {
    "n": "艾希璐璐",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mzg2MDkxOTgy",
-   "t": "2星炸弹；玩月男比玩这个好",
+   "t": "2星炸弹",
    "tier": "A",
    "u": "",
    "core": ""
