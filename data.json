@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:46:47+08:00",
+ "updated": "2026-12-09T12:33:18+08:00",
  "source": "小鱼一图流·抢跑群表格",
  "sheet": "https://docs.qq.com/sheet/DTmVId0dNVmRVTmJC?tab=mdrc0p",
  "codes": [
@@ -53,10 +53,26 @@
   },
   {
    "n": "护卫狗头",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Nzk2MDgwMTc2",
+   "t": "铲狗头回血有问题，无所谓大天使专，都可以带1个",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/U2UPZwFXpn48UweG0J3Lcg",
+   "core": ""
+  },
+  {
+   "n": "护卫狗头",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NzE2NzQ2MjIx",
    "t": "也叫护卫芬妮 或护卫烈娜塔；先做后排+狗头，贾慢捡",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/ucSSL7U-Gpb0x-WqPDbLqw",
+   "core": ""
+  },
+  {
+   "n": "永恩阿狸",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NzQyNDY5MDQ0",
+   "t": "阿狸伤害低盖伦冕卫强",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/Rs9Rq0y5uNHNQB8GWk99Gg",
    "core": ""
   },
   {
@@ -97,6 +113,14 @@
    "t": "",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/luQDMv44vhA65bRXzz7LkA",
+   "core": ""
+  },
+  {
+   "n": "芬妮艾希-小鱼XAK9",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NzkyODg4NzI5",
+   "t": "早期没2迅 所以必出羊刀 别改艾希站位",
+   "tier": "S",
+   "u": "",
    "core": ""
   },
   {
@@ -252,14 +276,6 @@
    "core": ""
   },
   {
-   "n": "月男璐璐",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5",
-   "t": "2星炸弹；已修复 可能再降",
-   "tier": "A",
-   "u": "https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg",
-   "core": ""
-  },
-  {
    "n": "爵士VN95",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTQyODUzNDE1",
    "t": "",
@@ -316,11 +332,19 @@
    "core": ""
   },
   {
+   "n": "芬妮辛德拉-小鱼X技木",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Nzg0MDI3NzM1",
+   "t": "",
+   "tier": "A",
+   "u": "",
+   "core": ""
+  },
+  {
    "n": "闭环男枪VN",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTM0NjA3OTI1",
    "t": "",
    "tier": "A",
-   "u": "",
+   "u": "https://mp.weixin.qq.com/s/iJ-yBkPPEb4gxNloJw4pQw",
    "core": ""
   },
   {
@@ -393,6 +417,14 @@
    "t": "举高点提伯斯",
    "tier": "B",
    "u": "",
+   "core": ""
+  },
+  {
+   "n": "月男璐璐",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5",
+   "t": "2星炸弹；机制已修复",
+   "tier": "B",
+   "u": "https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg",
    "core": ""
   },
   {
