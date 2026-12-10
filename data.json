@@ -1,22 +1,30 @@
 {
- "updated": "2026-12-09T12:33:18+08:00",
+ "updated": "2026-12-10T15:14:08+08:00",
  "source": "小鱼一图流·抢跑群表格",
  "sheet": "https://docs.qq.com/sheet/DTmVId0dNVmRVTmJC?tab=mdrc0p",
  "codes": [
   {
-   "n": "4射德莱文卡莎",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzYzODM3NTc5",
-   "t": "",
+   "n": "5高能流行",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDMwNjYxNzYx",
+   "t": "2星炸弹",
    "tier": "S",
-   "u": "https://mp.weixin.qq.com/s/XZ-OhhkNASegaSw2VBTZEQ",
+   "u": "https://mp.weixin.qq.com/s/5497E_-SATjrfddyPBjHVA",
    "core": ""
   },
   {
-   "n": "5高能流行",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDMwNjYxNzYx",
-   "t": "2星炸弹；已修复",
+   "n": "7五杀-需转",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2ODQyODcxMjY4",
+   "t": "已修复",
    "tier": "S",
-   "u": "https://mp.weixin.qq.com/s/5497E_-SATjrfddyPBjHVA",
+   "u": "https://mp.weixin.qq.com/s/k8gy6A1HZ1qFAuHqPJvSbg",
+   "core": ""
+  },
+  {
+   "n": "7离子火花",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2ODM5MDQ3NjYy",
+   "t": "最好的盗宗",
+   "tier": "S",
+   "u": "",
    "core": ""
   },
   {
@@ -28,11 +36,19 @@
    "core": ""
   },
   {
-   "n": "凯南专属",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTcxNTg4MjAz",
-   "t": "他是电他是光；已修复",
+   "n": "主宰辛德拉",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2ODgyNjMzNjkw",
+   "t": "",
    "tier": "S",
-   "u": "https://mp.weixin.qq.com/s/-ZmS5PwKkFgUWwUCTK8-Cg",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "俄洛伊艾希-小鱼XAK9",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2OTEzMTE3OTAz",
+   "t": "",
+   "tier": "S",
+   "u": "",
    "core": ""
   },
   {
@@ -44,19 +60,19 @@
    "core": ""
   },
   {
+   "n": "天才拉克丝-小鱼X17",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2ODI3OTA3ODc1",
+   "t": "",
+   "tier": "S",
+   "u": "",
+   "core": ""
+  },
+  {
    "n": "天才蚂蚱",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzY4NjQ1MjQ3",
    "t": "",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/TOvESf8nqsji-ggQUeePug",
-   "core": ""
-  },
-  {
-   "n": "护卫狗头",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Nzk2MDgwMTc2",
-   "t": "铲狗头回血有问题，无所谓大天使专，都可以带1个",
-   "tier": "S",
-   "u": "https://mp.weixin.qq.com/s/U2UPZwFXpn48UweG0J3Lcg",
    "core": ""
   },
   {
@@ -70,7 +86,7 @@
   {
    "n": "永恩阿狸",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NzQyNDY5MDQ0",
-   "t": "阿狸伤害低盖伦冕卫强",
+   "t": "已修复",
    "tier": "S",
    "u": "https://mp.weixin.qq.com/s/Rs9Rq0y5uNHNQB8GWk99Gg",
    "core": ""
@@ -109,6 +125,14 @@
   },
   {
    "n": "编舞铁男",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2ODQ3NjY0Njg1",
+   "t": "已修复",
+   "tier": "S",
+   "u": "https://mp.weixin.qq.com/s/luQDMv44vhA65bRXzz7LkA",
+   "core": ""
+  },
+  {
+   "n": "编舞铁男",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NjIwNTc2MTQ5",
    "t": "",
    "tier": "S",
@@ -126,7 +150,7 @@
   {
    "n": "4古典烬",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU5MzA2NDkz",
-   "t": "2古典开局；铲子锤石巨他妈难解",
+   "t": "2古典开；BUG已修复；已修复",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/M3SmU3vrbUX7o6h-2tVJeg",
    "core": ""
@@ -142,9 +166,17 @@
   {
    "n": "4射佛耶德",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwNTc3MDcw",
-   "t": "佛耶戈开局；铲佛耶戈 比云顶差",
+   "t": "佛耶戈开局；已修复",
    "tier": "A",
    "u": "",
+   "core": ""
+  },
+  {
+   "n": "4射德莱文卡莎",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzYzODM3NTc5",
+   "t": "",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/XZ-OhhkNASegaSw2VBTZEQ",
    "core": ""
   },
   {
@@ -182,7 +214,7 @@
   {
    "n": "6舞者佛耶戈",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxNDA0NjY0",
-   "t": "佛耶戈开局；铲佛耶戈 比云顶差",
+   "t": "佛耶戈开局",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/krV0bFXunoPtOzJPklU4ow",
    "core": ""
@@ -191,14 +223,6 @@
    "n": "7五杀-需转",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjkyNzUyNjIz",
    "t": "",
-   "tier": "A",
-   "u": "",
-   "core": ""
-  },
-  {
-   "n": "7海之歌-需转",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc2MTM4NTc3",
-   "t": "负面bug 比云顶差",
    "tier": "A",
    "u": "",
    "core": ""
@@ -228,19 +252,19 @@
    "core": ""
   },
   {
-   "n": "主宰男枪",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwOTc4Mzk4",
-   "t": "负面bug 比云顶差",
-   "tier": "A",
-   "u": "https://mp.weixin.qq.com/s/F6iX7K8qrsMzj2bZ5IvjLA",
-   "core": ""
-  },
-  {
    "n": "兔兔牛牛",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwNDM0NzI2",
    "t": "连败烂局",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/YmXXjAY7rik-ALv-1VEhFg",
+   "core": ""
+  },
+  {
+   "n": "凯南专属",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NTcxNTg4MjAz",
+   "t": "他是电他是光；已修复",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/-ZmS5PwKkFgUWwUCTK8-Cg",
    "core": ""
   },
   {
@@ -260,19 +284,19 @@
    "core": ""
   },
   {
-   "n": "巴德木木",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwMjMwNzAz",
-   "t": "",
-   "tier": "A",
-   "u": "",
-   "core": ""
-  },
-  {
    "n": "护卫烈娜塔",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYxODU5NjE3",
    "t": "负面bug 比云顶差",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/YwdlULRSaqM4XJxzk_61Tw",
+   "core": ""
+  },
+  {
+   "n": "护卫狗头",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Nzk2MDgwMTc2",
+   "t": "已修复",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/U2UPZwFXpn48UweG0J3Lcg",
    "core": ""
   },
   {
@@ -286,7 +310,7 @@
   {
    "n": "爵士泽丽",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MDU4MTA4",
-   "t": "负面bug 比云顶差",
+   "t": "已修复",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/QhqqRyg4mTz83_M0RlZ2yQ",
    "core": ""
@@ -294,15 +318,7 @@
   {
    "n": "爵士泽丽-带吸血鬼版",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc1NTg1MTA2",
-   "t": "负面bug 比云顶差",
-   "tier": "A",
-   "u": "",
-   "core": ""
-  },
-  {
-   "n": "爵士男枪",
-   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAyODAxOTQ3",
-   "t": "负面bug 比云顶差",
+   "t": "已修复",
    "tier": "A",
    "u": "",
    "core": ""
@@ -317,10 +333,26 @@
   },
   {
    "n": "编舞阿狸",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2ODM2NzIzNjY1",
+   "t": "已修复",
+   "tier": "A",
+   "u": "https://mp.weixin.qq.com/s/MPuzvp3a2VoAENa9BYT_HA",
+   "core": ""
+  },
+  {
+   "n": "编舞阿狸",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjU1MjM5MTEw",
    "t": "阿狸伤害低于预期big",
    "tier": "A",
    "u": "https://mp.weixin.qq.com/s/MPuzvp3a2VoAENa9BYT_HA",
+   "core": ""
+  },
+  {
+   "n": "艾希安妮-小鱼X汐呱",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2ODg2MTQ5NDA3",
+   "t": "2星炸弹",
+   "tier": "A",
+   "u": "",
    "core": ""
   },
   {
@@ -366,7 +398,7 @@
   {
    "n": "4安可EZ",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYyMjA3NDky",
-   "t": "负面bug 比云顶差",
+   "t": "已修复",
    "tier": "B",
    "u": "https://mp.weixin.qq.com/s/5c82ZIS7tKkhhIuAAjT-pA",
    "core": ""
@@ -385,6 +417,22 @@
    "t": "",
    "tier": "B",
    "u": "",
+   "core": ""
+  },
+  {
+   "n": "7海之歌-需转",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2Mjc2MTM4NTc3",
+   "t": "伤害依然异常低；已修复",
+   "tier": "B",
+   "u": "",
+   "core": ""
+  },
+  {
+   "n": "主宰男枪",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjYwOTc4Mzk4",
+   "t": "伤害依然异常低；已修复",
+   "tier": "B",
+   "u": "https://mp.weixin.qq.com/s/F6iX7K8qrsMzj2bZ5IvjLA",
    "core": ""
   },
   {
@@ -420,11 +468,27 @@
    "core": ""
   },
   {
+   "n": "巴德木木",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MjgwMjMwNzAz",
+   "t": "",
+   "tier": "B",
+   "u": "",
+   "core": ""
+  },
+  {
    "n": "月男璐璐",
    "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2NDQzMDE3MDQ5",
    "t": "2星炸弹；机制已修复",
    "tier": "B",
    "u": "https://mp.weixin.qq.com/s/eKhkolJnFRdDiq1bHlDEqg",
+   "core": ""
+  },
+  {
+   "n": "爵士男枪",
+   "c": "MjE5OTE0MDkxODI4MDc2MDkxNzk2MzAyODAxOTQ3",
+   "t": "伤害依然异常低；已修复",
+   "tier": "B",
+   "u": "",
    "core": ""
   },
   {
